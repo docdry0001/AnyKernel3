@@ -13,13 +13,13 @@
 ## AnyKernel setup
 # begin properties (./build.py will set these)
 properties() { '
-kernel.string=NetHunter Kernel for the Samsung Galaxy S10 beyond1lte (Exynos9820)
+kernel.string=NetHunter Kernel for the Samsung Galaxy S10+ beyond1lte (Exynos9820)
 do.devicecheck=1
 do.modules=0
 do.systemless=0    # Never use this for NetHunter kernels as it prevents us from writing to /lib/modules
 do.cleanup=0
 do.cleanuponabort=0
-device.name1=samsung_exynos9820 beyond1lte SM-G973F exynos9820 Galaxy S10 beyond1lte-los
+device.name1=samsung_exynos9820 beyond2te SM-G975F exynos9820 Galaxy S10+ beyond2lte-los
 device.name2=
 device.name3=
 device.name4=
